@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Beautiful Memories ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #16002b, #39004d, #1c0033);
+    color: white;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #ffcf70;
+    margin: 25px 0 12px;
+}
+
+.subtitle {
+    color: #f5d9ff;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 600px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    color: #ffcf70;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #f5eafa;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.photo {
+    background: rgba(255,255,255,0.08);
+    border: 2px dashed #c58bdc;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.photo img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.photo span {
+    display: block;
+    padding: 12px 5px;
+    color: #ffcf70;
+    font-size: 14px;
+}
+
+/* BIG PHOTO */
+
+.photo-big {
+    grid-column: span 2;
+}
+
+.photo-big img {
+    height: 350px;
+}
+
+.message {
+    background: #4a1760;
+    border-radius: 18px;
+    max-width: 600px;
+    padding: 30px 22px;
+    margin: 30px auto;
+    line-height: 1.9;
+}
+
+.message h2 {
+    color: #ffcf70;
+    margin-bottom: 15px;
+}
+
+a {
+    display: inline-block;
+    color: #ffcf70;
+    text-decoration: none;
+    border: 1px solid #ffcf70;
+    padding: 12px 22px;
+    border-radius: 25px;
+    margin: 25px 0;
+}
+
+a:hover {
+    background: #ffcf70;
+    color: #16002b;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    color: #d9b5e9;
+    font-size: 13px;
+}
+
+@media(max-width: 450px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-big {
+        grid-column: span 1;
+    }
+
+    .photo img {
+        height: 280px;
+    }
+
+    .photo-big img {
+        height: 320px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>📸 Our Beautiful Memories ❤️</h1>
+
+<p class="subtitle">
+Every picture has a story, and every story has you. 🥹
+</p>
+
+<div class="card">
+    <h2>🥹 The Random Talks</h2>
+    <p>
+        Those random conversations that somehow become
+        the best part of the day. Sometimes we talk about
+        everything, sometimes about nothing, but every
+        moment feels special.
+    </p>
+</div>
+
+<div class="card">
+    <h2>😂 The Crazy Moments</h2>
+    <p>
+        All the silly jokes, unexpected laughter,
+        funny faces and crazy things we share.
+        These little moments are actually the biggest memories.
+    </p>
+</div>
+
+<h2 style="color:#ffcf70; margin-top:40px;">
+    💜 Our Photo Gallery 💜
+</h2>
+
+<p style="color:#e5c5f2; margin:12px;">
+    A little collection of our unforgettable moments.
+</p>
+
+<div class="gallery">
+
+    <!-- FIRST PHOTO -->
+    <div class="photo photo-big">
+        <!-- এখানে প্রথম ছবির নাম বসাবে -->
+        <img src="1.jpg" alt="First Photo">
+        <span>❤️ First Memory ❤️</span>
+    </div>
+
+    <!-- SECOND PHOTO -->
+    <div class="photo">
+        <!-- এখানে দ্বিতীয় ছবির নাম বসাবে -->
+        <img src="2.jpg" alt="Second Photo">
+        <span>✨ Second Memory ✨</span>
+    </div>
+
+    <!-- THIRD PHOTO -->
+    <div class="photo">
+        <!-- এখানে তৃতীয় ছবির নাম বসাবে -->
+        <img src="3.jpg" alt="Third Photo">
+        <span>🥹 Third Memory 🥹</span>
+    </div>
+
+    <!-- FOURTH PHOTO -->
+    <div class="photo">
+        <!-- এখানে চতুর্থ ছবির নাম বসাবে -->
+        <img src="4.jpg" alt="Fourth Photo">
+        <span>🌸 Fourth Memory 🌸</span>
+    </div>
+
+    <!-- FIFTH PHOTO -->
+    <div class="photo">
+        <!-- এখানে পঞ্চম ছবির নাম বসাবে -->
+        <img src="5.jpg" alt="Fifth Photo">
+        <span>🫂 Fifth Memory 🫂</span>
+    </div>
+
+</div>
+
+<div class="card">
+    <h2>🫂 The Unforgettable Bond</h2>
+    <p>
+        No matter how far life takes us, I hope we always
+        stay connected. We may have different paths,
+        different dreams and different destinations,
+        but some memories will always remain close
+        to our hearts.
+    </p>
+</div>
+
+<div class="message">
+
+    <h2>💌 A Little Message For You</h2>
+
+    <p>
+        Life is full of unexpected people and unexpected
+        moments. But some people make ordinary days
+        feel extraordinary.
+
+        <br><br>
+
+        Thank you for being a part of my memories,
+        for all the smiles, laughter and little moments.
+
+        <br><br>
+
+        I hope we create thousands of beautiful memories
+        together in the coming years.
+
+        <br><br>
+
+        No matter what happens, these memories
+        will always have a special place in my heart.
+
+        <br><br>
+
+        <b>Stay Happy, Stay Blessed! ❤️</b>
+    </p>
+
+</div>
+
+<h2 style="color:#ffcf70; margin-top:35px;">
+    More Memories, More Happiness! ❤️
+</h2>
+
+<a href="home.html">← Back to Home</a>
+
+<footer>
+    Made with ❤️ and lots of memories.
+    <br><br>
+    Always Keep Smiling! 🌸
+</footer>
+
+</body>
+</html>
